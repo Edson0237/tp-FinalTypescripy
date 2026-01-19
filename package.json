@@ -1,0 +1,22 @@
+{
+  "name": "eventia",
+  "version": "1.0.0",
+  "description": "Application web de gestion d'événements",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && live-server --port=3000",
+    "dev": "tsc -w"
+  },
+  "keywords": [
+    "typescript",
+    "events",
+    "management"
+  ],
+  "author": "Achley Danielle",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^4.9.5",
+    "live-server": "^1.2.2"
+  }
+}

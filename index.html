@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventia - Gestion d'événements</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+    <header>
+        <div class="div1">
+            <img src="./assets/images/e0390462f8221d8caee3fc7ca052d1e5.jpg" alt="" class="logo">
+            <div class="nom">Eventia</div>
+        </div>
+        <div class="div2">
+            <div><a href="#">creer</a></div>
+            <div><a href="#">afficher</a></div>
+            <div><a href="#">consulter</a></div>
+            <div><a href="#">filtrer</a></div>
+            <div><a href="/src/pages/login.html"><button>Se connecter</button></a></div>
+        </div>
+    </header>
+
+    <div class="contenu">
+        <div class="texte">
+            <div class="texte1">
+                <h1>Bienvenue sur Eventia</h1>
+                <p>Eventia est une application web de gestion d'évènements
+                    qui permet de créer, consulter et gérer des évènements en toute simplicité.
+                    Elle offre aux utilisateurs la possibilité se s'inscrire a des
+                    évènements tout en respectant les contraintes de disponibilité et de dates.</p>
+                <a href="/src/pages/login.html"><button>creer un évènements</button></a>
+            </div>
+            <div class="aprestexte">
+                <div>
+                    <p class="chiffre">20+</p>
+                    <p>évènements crées</p>
+                </div>
+                <div>
+                    <p class="chiffre">100+</p>
+                    <p>participants inscrits</p>
+                </div>
+                <div>
+                    <p class="chiffre">4</p>
+                    <p>categories disponible</p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/images/5927f255f70e031d47270fb94d705738.jpg" alt="" class="image1">
+    </div>
+
+    <div class="basdepage">
+        <div class="titre">
+            <h2>Événements Disponibles</h2>
+        </div>
+
+        <div class="home-filters">
+            <input type="text" id="homeSearchInput" placeholder="Rechercher (titre, description, lieu)...">
+            <select id="homeCategoryFilter">
+                <option value="">Toutes les catégories</option>
+                <option value="conference">Conférence</option>
+                <option value="atelier">Atelier</option>
+                <option value="sport">Sport</option>
+                <option value="musique">Musique</option>
+                <option value="autre">Autre</option>
+            </select>
+        </div>
+        <div id="events-list-home"></div>
+
+        <div id="pagination-controls" class="pagination-controls">
+            <button id="prev-events" class="pagination-arrow" disabled>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+                Précédent
+            </button>
+            <button id="next-events" class="pagination-arrow">
+                Suivant
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+
+    <div id="inscriptionModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Inscription à l'événement</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="event-info">
+                    <h3 id="modalEventTitle"></h3>
+                    <p id="modalEventDetails"></p>
+                </div>
+                <form id="modalInscriptionForm">
+                    <div class="form-group">
+                        <label for="modalNom">Nom & Prénom</label>
+                        <input type="text" id="modalNom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="modalEmail">Email Institutionnel</label>
+                        <input type="email" id="modalEmail" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-submit">Confirmer l'inscription</button>
+                        <button type="button" class="btn-cancel">Annuler</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div id="notification" class="notification"></div>
+
+    <script type="module" src="./dist/main.js"></script>
+</body>
+
+</html>
